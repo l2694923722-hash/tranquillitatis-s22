@@ -1,0 +1,51 @@
+{
+  "runtime": "CPython 3.12.13 / torch 2.8.0+cpu / FP32 / 1 thread / Windows x64",
+  "input": "examples/field-notes.txt repeated after tokenization, one BOS",
+  "example_sha256": "ba8076be1fbfd8fc2fb479e0e61f92b24a7a7652cc33ef2c980324e83679c636",
+  "weights_sha256": "8f163150f4a559eb269e7d3c4eb158b9a903c8973b7848a1c2567f46b6508206",
+  "tokenizer_sha256": "98fcecbac5d0f3d66a8ff3287aaf6ed9494560fd38380ab0d7c77dc90d4320ab",
+  "chunk_tokens": 256,
+  "probe_tokens": 32,
+  "probes": [
+    {
+      "tokens": 1024,
+      "carry_bytes": 512,
+      "carry_sha256": "ff82d7843a069576e076cb699b32d47161406bdb8098823687465f915d2f724c",
+      "reference_logits_sha256": "d1f2bcec02f3449df252dd27b0d1dda72b893087a3d81be3292fb2339fa1c9ff",
+      "restored_logits_sha256": "d1f2bcec02f3449df252dd27b0d1dda72b893087a3d81be3292fb2339fa1c9ff",
+      "reference_end_sha256": "9c0b7adf5b8fecdfca8a08d6667787f38e77db977c960f2bf0203e831c6134e2",
+      "restored_end_sha256": "9c0b7adf5b8fecdfca8a08d6667787f38e77db977c960f2bf0203e831c6134e2",
+      "reset_changes": 8
+    },
+    {
+      "tokens": 8192,
+      "carry_bytes": 512,
+      "carry_sha256": "2eced960a69257049f4a7c91fd28921e83d51d5c26e45fa169f08068f328d266",
+      "reference_logits_sha256": "8543c6da46f45b3d9876c42a89edac33c04a002acada08c3d171bed2c0a5fea4",
+      "restored_logits_sha256": "8543c6da46f45b3d9876c42a89edac33c04a002acada08c3d171bed2c0a5fea4",
+      "reference_end_sha256": "a12979d9bf6ec7d2b2700998a25870251c10aaae5874489e9d52239afaa0067d",
+      "restored_end_sha256": "a12979d9bf6ec7d2b2700998a25870251c10aaae5874489e9d52239afaa0067d",
+      "reset_changes": 4
+    },
+    {
+      "tokens": 32768,
+      "carry_bytes": 512,
+      "carry_sha256": "1ccd1286c6519c436afcf20f45f9cb2bef15a6525e72d0fb0c6b7f0e5b21da47",
+      "reference_logits_sha256": "cb1fd18bccca8eaa6a9319629097c1bc90dbd3fc36621253da4c13110c712a5f",
+      "restored_logits_sha256": "cb1fd18bccca8eaa6a9319629097c1bc90dbd3fc36621253da4c13110c712a5f",
+      "reference_end_sha256": "245147d5a173f636889de7a5a0ef6af36160664611ca58ab898178a3945bf492",
+      "restored_end_sha256": "245147d5a173f636889de7a5a0ef6af36160664611ca58ab898178a3945bf492",
+      "reset_changes": 9
+    },
+    {
+      "tokens": 131072,
+      "carry_bytes": 512,
+      "carry_sha256": "e63267715319bf5ae0ce6c52cd8a074f495a7ff67f9ed23b06e8394876f28bfe",
+      "reference_logits_sha256": "c9d7a7167e95e570e73f651e6a115bb01de75a92dccba92b51beb0b62a906f8a",
+      "restored_logits_sha256": "c9d7a7167e95e570e73f651e6a115bb01de75a92dccba92b51beb0b62a906f8a",
+      "reference_end_sha256": "4ede2a84d3669a648fdcb4bec889252f1d14c396e07e00b8bf32717695eb5c88",
+      "restored_end_sha256": "4ede2a84d3669a648fdcb4bec889252f1d14c396e07e00b8bf32717695eb5c88",
+      "reset_changes": 9
+    }
+  ]
+}

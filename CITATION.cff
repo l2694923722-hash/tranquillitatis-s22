@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the software version you used. The associated paper describes the broader research program."
+title: "Tranquillitatis S22 — Omega 2.55M streaming reference"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/l2694923722-hash/tranquillitatis-s22"
+date-released: 2026-12-23
+version: "1.0.0"
+authors:
+  - family-names: "Lin"
+    given-names: "Yide"
+    affiliation: "吉林省白月壤科技有限公司"
+  - name: "WhiteMoonsoil Ω-Lab Research Team"
+references:
+  - type: report
+    title: "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream"
+    authors:
+      - family-names: "Lin"
+        given-names: "Yide"
+      - name: "WhiteMoonsoil Ω-Lab Research Team"
+    version: "1.4 RC2"
+    doi: "10.5281/zenodo.25366858"

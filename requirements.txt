@@ -1,0 +1,5 @@
+# Tested with Python 3.12, CPU PyTorch 2.8.0, NumPy 2.5.1.
+torch==2.8.0
+numpy>=1.26,<3
+safetensors>=0.5,<1
+tokenizers==0.22.2

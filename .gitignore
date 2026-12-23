@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+runs/
+*.bin
+*.pt
+*.safetensors
+!assets/omega-2.55m.safetensors
+.DS_Store
+Thumbs.db
